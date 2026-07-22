@@ -1,0 +1,7 @@
+streamlit
+groq
+google-generativeai
+openai
+python-dotenv
+pypdf
+pandas
